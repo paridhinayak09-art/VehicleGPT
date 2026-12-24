@@ -1,0 +1,2 @@
+Some script files had ".txt" added so email would accept this zip.
+To restore: remove the final ".txt" (e.g. app.js.txt -> app.js).
